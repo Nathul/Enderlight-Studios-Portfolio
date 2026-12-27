@@ -1,19 +1,31 @@
 # Cyberpunk Hoverbike
 
-**Status:** Model and land/water/flight animations prepared; in-game integration/testing next.
+**Created by:** enderlight Studios  
+**Platform:** Minecraft Bedrock Edition  
+**Tested version:** 26.71  
+**Project type:** Custom Minecraft Add-on
 
-## Concept
-A futuristic rideable vehicle for Minecraft Bedrock.
+## Overview
+A custom futuristic hoverbike featuring a detailed 3D model, custom textures, and animated transformations for different environments.
 
-## Planned gameplay
-- Tilt-based flight control
-- Six forward gears with manual shifting
+## Completed work
+- Custom Blockbench 3D model
+- Six texture variants: Standard, Arctic, Inferno, Void, Zenith, and Toxic
+- Land idle animation
+- Water transformation and water mode animations
+- Sky transformation and flight animations
+- Land reset animation
+- In-game screenshots and demonstration video
+
+## Development status
+The model and animations have been created, and an in-game demonstration has been recorded in Minecraft Bedrock 26.71.
+
+## Planned enhancements
+- Tilt-based flight controls
+- Six-speed manual gearbox
 - Seated 180-degree rotation
+- Minimal futuristic dashboard
 
-## Evidence to add
-- [ ] In-game screenshots
-- [ ] Short riding demonstration
-- [ ] Tested Minecraft version
-- [ ] Feature test results
-
-Only mark a mechanic complete after it is implemented and tested in-game.
+## Creator
+**enderlight Studios**  
+Create • Innovate • Explore
