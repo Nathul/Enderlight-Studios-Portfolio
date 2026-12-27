@@ -1,4 +1,4 @@
-# enderlight Studios — Minecraft Creator Portfolio
+# Enderlight Studios — Minecraft Creator Portfolio
 
 An individual hobby creator portfolio documenting original Minecraft projects.
 
