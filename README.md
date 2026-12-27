@@ -1,72 +1,116 @@
-# Enderlight Studios — Minecraft Creator Portfolio
+# ENDERLIGHT STUDIOS
+### CREATE | INNOVATE | EXPLORE
 
-An individual hobby creator portfolio documenting original Minecraft projects.
+<p align="center">
+  <img src="assets/portfolio-banners/banner.png" alt="Enderlight Studios Banner" width="100%">
+</p>
 
-## About
-I create and experiment with Minecraft Bedrock add-ons, custom models, animations, interactive mechanics, and original worlds. This repository is a work-in-progress portfolio: project statuses are kept honest and updated as features are implemented and tested.
+<p align="center">
+  <b>Independent Minecraft Creator Portfolio</b>
+  <br>
+  Original ideas. Custom creations. Experimental worlds.
+</p>
 
-## Featured projects
+---
 
-### Cyberpunk Hoverbike
-**Status:** Blockbench model and land/water/flight animations prepared; in-game integration and testing are the next step.
+## About the Studio
 
-A futuristic rideable vehicle concept. Planned gameplay includes tilt-based flight, a six-speed manual gearbox, and seated rotation. Do not describe planned mechanics as finished until they work in-game.
+Welcome to **enderlight Studios**, an independent hobby creator studio focused on exploring creativity and innovation inside Minecraft.
 
-### Minecraft Structure Importer
-**Status:** Prototype / development.
+I work on original Minecraft Bedrock projects, including custom vehicles, 3D models, animations, interactive mechanics, structure tools and imaginative worlds.
 
-Explores direct structure import into Minecraft with an in-world blueprint-style presentation. The design goal is to use the exact blocks specified by a build rather than substituting alternatives. Achievement compatibility and version support must be verified through testing.
+This portfolio documents my development journey, showcases completed work and tracks projects currently in development.
 
-### Fantasy Planet World
-**Status:** Concept.
+## Featured Projects
 
-An original magical-world concept with distinct regions and environmental storytelling. This is a concept showcase until a playable world build is available.
+### 01. Cyberpunk Hoverbike
 
-## Repository structure
+**Status: In-game demonstration recorded**
 
-```text
-enderlight-studios-portfolio/
-├── README.md
-├── portfolio/
-│   └── enderlight-studios-creator-portfolio.pdf
-├── projects/
-│   ├── cyberpunk-hoverbike/
-│   │   ├── README.md
-│   │   ├── screenshots/
-│   │   └── videos/
-│   ├── structure-importer/
-│   │   ├── README.md
-│   │   ├── screenshots/
-│   │   └── videos/
-│   └── fantasy-planet-world/
-│       ├── README.md
-│       └── concept-art/
-└── assets/
-    ├── logo/
-    └── portfolio-banners/
-```
+A futuristic custom hoverbike designed for Minecraft Bedrock Edition.
 
-## What to include for each project
-- Short description and project goals
-- Current status: concept, in development, implemented, or tested
-- Minecraft edition and exact version tested
-- Installation/import instructions
-- In-game screenshots and a short demonstration
-- Feature checklist separating completed from planned features
-- Known issues and limitations
-- Credits and licenses for third-party assets
+**Completed:**
+- Custom Blockbench 3D model
+- Six custom texture variants
+- Land, water and sky animation systems
+- In-game demonstration
+- Tested on Minecraft Bedrock 26.71
 
-## Quality checklist
-- [ ] Original concept and clear description
-- [ ] Import/install instructions
-- [ ] Tested in a clean world on a stated version
-- [ ] No missing assets or broken references
-- [ ] Screenshots show actual in-game results
-- [ ] Feature claims match the tested build
-- [ ] Third-party assets and references are credited
+**Planned:**
+- Tilt-based flight controls
+- Six-speed manual gearbox
+- Seated 180-degree rotation
+- Minimal futuristic dashboard
 
-## Links
-- GitHub profile: _add your profile URL_
-- Public contact: _optional_
+**Explore:**
+- [Project Documentation](projects/cyberpunk-hoverbike/README.md)
+- [3D Model](projects/cyberpunk-hoverbike/cyberpunk_hoverbike.bbmodel)
+- [Front Screenshot](projects/cyberpunk-hoverbike/screenshots/Front.png)
+- [Side Screenshot](projects/cyberpunk-hoverbike/screenshots/Sideways%20.png)
+- [Demonstration Video](projects/cyberpunk-hoverbike/videos/Proof.mp4)
 
-This is a personal hobby portfolio and is not affiliated with or endorsed by Mojang or Microsoft. Minecraft is a trademark of Microsoft/Mojang.
+---
+
+### 02. Minecraft Structure Importer
+
+**Status: Prototype / Development**
+
+An experimental structure-importing project focused on bringing external builds into Minecraft.
+
+**Core goals:**
+- Direct structure import workflow
+- In-world blueprint-style presentation
+- Exact block preservation without substitutions
+- Achievement-friendly design, subject to testing
+
+[Explore Project](projects/structure-importer/README.md)
+
+---
+
+### 03. Fantasy Planet World
+
+**Status: Concept Development**
+
+An original fantasy world concept featuring magical environments, distinctive regions, mysterious locations and environmental storytelling.
+
+The goal is to create an imaginative world with its own identity and atmosphere.
+
+[Explore Project](projects/fantasy-planet-world/README.md)
+
+---
+
+## Studio Showcase
+
+<p align="center">
+  <img src="assets/logo/logo.png" alt="Enderlight Studios Logo" width="180">
+</p>
+
+**CREATE | INNOVATE | EXPLORE**
+
+This portfolio will continue to grow as projects are developed, tested and documented.
+
+## Creator
+
+**Nathul**  
+Founder and Individual Creator  
+**enderlight Studios**
+
+- [GitHub Profile](https://github.com/Nathul)
+- [Project Repository](https://github.com/Nathul/Enderlight-Studios-Portfolio)
+- [Creator Portfolio PDF](portfolio/enderlight-studios-creator-portfolio.pdf)
+
+---
+
+## Disclaimer
+
+This is an independent hobby creator portfolio. It is not affiliated with, endorsed by, or sponsored by Mojang or Microsoft.
+
+Minecraft is a trademark of Microsoft/Mojang.
+
+---
+
+<p align="center">
+  **ENDERLIGHT STUDIOS**
+  <br>
+  CREATE | INNOVATE | EXPLORE
+</p>
