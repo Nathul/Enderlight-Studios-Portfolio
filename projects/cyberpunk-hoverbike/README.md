@@ -6,26 +6,62 @@
 **Project type:** Custom Minecraft Add-on
 
 ## Overview
-A custom futuristic hoverbike featuring a detailed 3D model, custom textures, and animated transformations for different environments.
 
-## Completed work
+Cyberpunk Hoverbike is a custom futuristic vehicle project featuring a detailed 3D model, custom textures, and animated transformations for land, water, and sky environments.
+
+## Features and Completed Work
+
 - Custom Blockbench 3D model
-- Six texture variants: Standard, Arctic, Inferno, Void, Zenith, and Toxic
+- Six texture variants:
+  - Standard
+  - Arctic
+  - Inferno
+  - Void
+  - Zenith
+  - Toxic
 - Land idle animation
-- Water transformation and water mode animations
-- Sky transformation and flight animations
+- Water transformation animation
+- Water mode animation
+- Sky transformation animation
+- Sky flight animation
 - Land reset animation
-- In-game screenshots and demonstration video
+- In-game demonstration in Minecraft Bedrock 26.71
 
-## Development status
-The model and animations have been created, and an in-game demonstration has been recorded in Minecraft Bedrock 26.71.
+## Project Gallery
 
-## Planned enhancements
+### In-game Screenshots
+
+**Front View**
+
+![Hoverbike Front View](screenshots/Front.png)
+
+**Side View**
+
+![Hoverbike Side View](screenshots/Sideways%20.png)
+
+### Demonstration Video
+
+[Watch the Cyberpunk Hoverbike demonstration](videos/Proof.mp4)
+
+## 3D Source Model
+
+[Download/View Blockbench Model](cyberpunk_hoverbike.bbmodel)
+
+## Development Status
+
+The custom model, texture variants, and animations have been created. An in-game demonstration has been recorded and tested in Minecraft Bedrock 26.71.
+
+## Planned Enhancements
+
 - Tilt-based flight controls
 - Six-speed manual gearbox
 - Seated 180-degree rotation
 - Minimal futuristic dashboard
 
+*These enhancements are planned and are not yet claimed as completed.*
+
 ## Creator
-**enderlight Studios**  
-Create • Innovate • Explore
+
+**Enderlight Studios**
+
+Create | Innovate | Explore
